@@ -1,4 +1,4 @@
-# 📝 Agente Gerador de Listas de Exercícios (RAG + LLM)
+# Agente Gerador de Listas de Exercícios (RAG + LLM)
 
 Um agente que recebe o material de uma aula (slides, apostilas, documentos) e gera uma
 **lista de exercícios com gabarito**. Cada questão **cita a fonte** do material (arquivo e
